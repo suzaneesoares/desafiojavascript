@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h4 {
+    margin-top: 20px;
+}
+.botao{
+    background-color: #00bfef;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100px;
+    height: 30px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.botaoC {
+    background-color: #6d3cff;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    width: 100px;
+    height: 20px;
+    margin-top: 10px;
+}
